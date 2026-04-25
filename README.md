@@ -284,7 +284,17 @@ Iterates through selected PMLB datasets and hidden dimension grids; writes resul
 If you use this code in your research or publication, please cite:
 
 ```
-[Citation will be added once the paper is published]
+Islam, Ashhadul, Abdesselam Bouzerdoum, and Samir Brahim Belhaouari. "Bio-inspired adaptive neurons for dynamic weighting in artificial neural networks." AI Open (2026).
+```
+
+```
+@article{islam2026bio,
+  title={Bio-inspired adaptive neurons for dynamic weighting in artificial neural networks},
+  author={Islam, Ashhadul and Bouzerdoum, Abdesselam and Belhaouari, Samir Brahim},
+  journal={AI Open},
+  year={2026},
+  publisher={Elsevier}
+}
 ```
 
 ----------
